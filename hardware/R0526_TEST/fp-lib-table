@@ -1,0 +1,16 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "HWC_R04")(type "KiCad")(uri "${KIPRJMOD}/HWC_R04.pretty")(options "")(descr "R0.4 provisional footprints"))
+  (lib (name "HWC_R051")(type "KiCad")(uri "${KIPRJMOD}/HWC_R051.pretty")(options "")(descr "Review only"))
+  (lib (name "HWC_R053")(type "KiCad")(uri "${KIPRJMOD}/HWC_R053.pretty")(options "")(descr "Bulk cap candidates; review only"))
+  (lib (name "HWC_R055")(type "KiCad")(uri "${KIPRJMOD}/HWC_R055.pretty")(options "")(descr "Review footprints only; not fabrication approved"))
+  (lib (name "HWC_R056")(type "KiCad")(uri "${KIPRJMOD}/HWC_R056.pretty")(options "")(descr "Review footprints only; not fabrication approved"))
+  (lib (name "HWC_R057")(type "KiCad")(uri "${KIPRJMOD}/HWC_R057.pretty")(options "")(descr "Analog review footprints only"))
+  (lib (name "HWC_R058")(type "KiCad")(uri "${KIPRJMOD}/HWC_R058.pretty")(options "")(descr "Reset review footprint"))
+
+ (lib (name "HWC_R059")(type "KiCad")(uri "${KIPRJMOD}/HWC_R059.pretty")(options "")(descr "R059 review only"))
+
+ (lib (name "HWC_R0512")(type "KiCad")(uri "${KIPRJMOD}/HWC_R0512.pretty")(options "")(descr "Provisional protection part footprints, not release approved"))
+
+  (lib (name "HWC_R0515")(type "KiCad")(uri "${KIPRJMOD}/HWC_R0515.pretty")(options "")(descr "R0515 review footprints"))
+ (lib (name "HWC_R0517")(type "KiCad")(uri "${KIPRJMOD}/HWC_R0517.pretty")(options "")(descr "Review only")))

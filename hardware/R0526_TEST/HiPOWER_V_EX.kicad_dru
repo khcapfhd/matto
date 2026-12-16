@@ -1,0 +1,53 @@
+(version 1)
+# R0.5.10 engineering targets only; PLC 24V DC status dry contacts only.
+# No AC connection to J20/J21. Mains rules deliberately last (highest precedence).
+# Not a certification calculation; see Design_Rule_Basis_R0.5.10.txt.
+# R0.5.14: provisional nominal pad gap, U9 and U22 internal SMD pairs only.
+# Fabricator tolerance/land pattern qualification still HOLD; external copper remains 0.25 mm.
+(rule "R0514 internal fine pitch pads 0.20mm"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.Reference == 'U9' && B.Reference == 'U9') || (A.Reference == 'U22' && B.Reference == 'U22'))")
+  (constraint clearance (min 0.20mm)))
+(rule "R056 signal track width review"
+  (condition "A.Type == 'Track'")
+  (constraint track_width (min 0.25mm)))
+(rule "R056 routed copper clearance review"
+  (condition "A.Type == 'Track' || B.Type == 'Track' || A.Type == 'Via' || B.Type == 'Via'")
+  (constraint clearance (min 0.25mm)))
+(rule "R056 via diameter and drill review"
+  (condition "A.Type == 'Via'")
+  (constraint via_diameter (min 0.6mm))
+  (constraint hole_size (min 0.3mm)))
+(rule "R056 rail width +5V"
+  (condition "(A.NetName == '/+5V')")
+  (constraint track_width (min 0.8mm)))
+(rule "R056 rail width +12V"
+  (condition "(A.NetName == '/+12V')")
+  (constraint track_width (min 1mm)))
+(rule "R056 rail width +24V"
+  (condition "(A.NetName == '/+24V')")
+  (constraint track_width (min 1mm)))
+(rule "R056 rail width LCD_5V_RAW"
+  (condition "(A.NetName == '/12 POWER SUPPLY R0.4/LCD_5V_RAW')")
+  (constraint track_width (min 0.8mm)))
+(rule "R056 rail width LCD_POWER"
+  (condition "(A.NetName == '/LCD_POWER')")
+  (constraint track_width (min 0.8mm)))
+(rule "R056 PE to other review 1mm"
+  (condition "(((A.NetName == '/12 POWER SUPPLY R0.4/PE_CHASSIS') && !(B.NetName == '/12 POWER SUPPLY R0.4/PE_CHASSIS')) || ((B.NetName == '/12 POWER SUPPLY R0.4/PE_CHASSIS') && !(A.NetName == '/12 POWER SUPPLY R0.4/PE_CHASSIS')))")
+  (constraint clearance (min 1mm)))
+(rule "R0510 PLC24 contact bank functional review 0.5mm 0.8mm"
+  (condition "(A.NetName == '/FFA' || A.NetName == '/FFB' || A.NetName == '/FFC' || A.NetName == '/FFCA' || A.NetName == '/FFCB' || A.NetName == '/FFCC' || A.NetName == '/FFOA' || A.NetName == '/FFOB' || A.NetName == '/FFOC' || A.NetName == '/POA' || A.NetName == '/POB' || A.NetName == '/POC' || A.NetName == '/RC' || A.NetName == '/RL' || A.NetName == '/RR' || A.NetName == 'unconnected-(J20-Pad1)' || A.NetName == 'unconnected-(J20-Pad2)' || A.NetName == 'unconnected-(J20-Pad3)' || A.NetName == 'unconnected-(J20-Pad4)' || A.NetName == 'unconnected-(J20-Pad5)' || A.NetName == 'unconnected-(J20-Pad6)' || A.NetName == 'unconnected-(J20-Pad7)' || A.NetName == 'unconnected-(J20-Pad8)' || A.NetName == 'unconnected-(J20-Pad9)') && (B.NetName == '/FFA' || B.NetName == '/FFB' || B.NetName == '/FFC' || B.NetName == '/FFCA' || B.NetName == '/FFCB' || B.NetName == '/FFCC' || B.NetName == '/FFOA' || B.NetName == '/FFOB' || B.NetName == '/FFOC' || B.NetName == '/POA' || B.NetName == '/POB' || B.NetName == '/POC' || B.NetName == '/RC' || B.NetName == '/RL' || B.NetName == '/RR' || B.NetName == 'unconnected-(J20-Pad1)' || B.NetName == 'unconnected-(J20-Pad2)' || B.NetName == 'unconnected-(J20-Pad3)' || B.NetName == 'unconnected-(J20-Pad4)' || B.NetName == 'unconnected-(J20-Pad5)' || B.NetName == 'unconnected-(J20-Pad6)' || B.NetName == 'unconnected-(J20-Pad7)' || B.NetName == 'unconnected-(J20-Pad8)' || B.NetName == 'unconnected-(J20-Pad9)')")
+  (constraint clearance (min 0.5mm))
+  (constraint creepage (min 0.8mm)))
+(rule "R0510 PLC24 to non-mains domains review 2mm 2mm"
+  (condition "((((A.NetName == '/FFA' || A.NetName == '/FFB' || A.NetName == '/FFC' || A.NetName == '/FFCA' || A.NetName == '/FFCB' || A.NetName == '/FFCC' || A.NetName == '/FFOA' || A.NetName == '/FFOB' || A.NetName == '/FFOC' || A.NetName == '/POA' || A.NetName == '/POB' || A.NetName == '/POC' || A.NetName == '/RC' || A.NetName == '/RL' || A.NetName == '/RR' || A.NetName == 'unconnected-(J20-Pad1)' || A.NetName == 'unconnected-(J20-Pad2)' || A.NetName == 'unconnected-(J20-Pad3)' || A.NetName == 'unconnected-(J20-Pad4)' || A.NetName == 'unconnected-(J20-Pad5)' || A.NetName == 'unconnected-(J20-Pad6)' || A.NetName == 'unconnected-(J20-Pad7)' || A.NetName == 'unconnected-(J20-Pad8)' || A.NetName == 'unconnected-(J20-Pad9)') && !(B.NetName == '/FFA' || B.NetName == '/FFB' || B.NetName == '/FFC' || B.NetName == '/FFCA' || B.NetName == '/FFCB' || B.NetName == '/FFCC' || B.NetName == '/FFOA' || B.NetName == '/FFOB' || B.NetName == '/FFOC' || B.NetName == '/POA' || B.NetName == '/POB' || B.NetName == '/POC' || B.NetName == '/RC' || B.NetName == '/RL' || B.NetName == '/RR' || B.NetName == 'unconnected-(J20-Pad1)' || B.NetName == 'unconnected-(J20-Pad2)' || B.NetName == 'unconnected-(J20-Pad3)' || B.NetName == 'unconnected-(J20-Pad4)' || B.NetName == 'unconnected-(J20-Pad5)' || B.NetName == 'unconnected-(J20-Pad6)' || B.NetName == 'unconnected-(J20-Pad7)' || B.NetName == 'unconnected-(J20-Pad8)' || B.NetName == 'unconnected-(J20-Pad9)')) || ((B.NetName == '/FFA' || B.NetName == '/FFB' || B.NetName == '/FFC' || B.NetName == '/FFCA' || B.NetName == '/FFCB' || B.NetName == '/FFCC' || B.NetName == '/FFOA' || B.NetName == '/FFOB' || B.NetName == '/FFOC' || B.NetName == '/POA' || B.NetName == '/POB' || B.NetName == '/POC' || B.NetName == '/RC' || B.NetName == '/RL' || B.NetName == '/RR' || B.NetName == 'unconnected-(J20-Pad1)' || B.NetName == 'unconnected-(J20-Pad2)' || B.NetName == 'unconnected-(J20-Pad3)' || B.NetName == 'unconnected-(J20-Pad4)' || B.NetName == 'unconnected-(J20-Pad5)' || B.NetName == 'unconnected-(J20-Pad6)' || B.NetName == 'unconnected-(J20-Pad7)' || B.NetName == 'unconnected-(J20-Pad8)' || B.NetName == 'unconnected-(J20-Pad9)') && !(A.NetName == '/FFA' || A.NetName == '/FFB' || A.NetName == '/FFC' || A.NetName == '/FFCA' || A.NetName == '/FFCB' || A.NetName == '/FFCC' || A.NetName == '/FFOA' || A.NetName == '/FFOB' || A.NetName == '/FFOC' || A.NetName == '/POA' || A.NetName == '/POB' || A.NetName == '/POC' || A.NetName == '/RC' || A.NetName == '/RL' || A.NetName == '/RR' || A.NetName == 'unconnected-(J20-Pad1)' || A.NetName == 'unconnected-(J20-Pad2)' || A.NetName == 'unconnected-(J20-Pad3)' || A.NetName == 'unconnected-(J20-Pad4)' || A.NetName == 'unconnected-(J20-Pad5)' || A.NetName == 'unconnected-(J20-Pad6)' || A.NetName == 'unconnected-(J20-Pad7)' || A.NetName == 'unconnected-(J20-Pad8)' || A.NetName == 'unconnected-(J20-Pad9)'))) && !(A.NetName == '/12 POWER SUPPLY R0.4/AC_L' || A.NetName == '/12 POWER SUPPLY R0.4/AC_L_SMPS' || A.NetName == '/12 POWER SUPPLY R0.4/AC_N' || A.NetName == 'unconnected-(J24-NC-Pad2)' || A.NetName == 'unconnected-(J27-NC-Pad2)') && !(B.NetName == '/12 POWER SUPPLY R0.4/AC_L' || B.NetName == '/12 POWER SUPPLY R0.4/AC_L_SMPS' || B.NetName == '/12 POWER SUPPLY R0.4/AC_N' || B.NetName == 'unconnected-(J24-NC-Pad2)' || B.NetName == 'unconnected-(J27-NC-Pad2)'))")
+  (constraint clearance (min 2mm))
+  (constraint creepage (min 2mm)))
+(rule "R056 MAINS internal review 3mm"
+  (condition "(A.NetName == '/12 POWER SUPPLY R0.4/AC_L' || A.NetName == '/12 POWER SUPPLY R0.4/AC_L_SMPS' || A.NetName == '/12 POWER SUPPLY R0.4/AC_N' || A.NetName == 'unconnected-(J24-NC-Pad2)' || A.NetName == 'unconnected-(J27-NC-Pad2)') && (B.NetName == '/12 POWER SUPPLY R0.4/AC_L' || B.NetName == '/12 POWER SUPPLY R0.4/AC_L_SMPS' || B.NetName == '/12 POWER SUPPLY R0.4/AC_N' || B.NetName == 'unconnected-(J24-NC-Pad2)' || B.NetName == 'unconnected-(J27-NC-Pad2)')")
+  (constraint clearance (min 3mm))
+  (constraint creepage (min 3mm)))
+(rule "R056 MAINS to other domains review 6mm 8mm"
+  (condition "(((A.NetName == '/12 POWER SUPPLY R0.4/AC_L' || A.NetName == '/12 POWER SUPPLY R0.4/AC_L_SMPS' || A.NetName == '/12 POWER SUPPLY R0.4/AC_N' || A.NetName == 'unconnected-(J24-NC-Pad2)' || A.NetName == 'unconnected-(J27-NC-Pad2)') && !(B.NetName == '/12 POWER SUPPLY R0.4/AC_L' || B.NetName == '/12 POWER SUPPLY R0.4/AC_L_SMPS' || B.NetName == '/12 POWER SUPPLY R0.4/AC_N' || B.NetName == 'unconnected-(J24-NC-Pad2)' || B.NetName == 'unconnected-(J27-NC-Pad2)')) || ((B.NetName == '/12 POWER SUPPLY R0.4/AC_L' || B.NetName == '/12 POWER SUPPLY R0.4/AC_L_SMPS' || B.NetName == '/12 POWER SUPPLY R0.4/AC_N' || B.NetName == 'unconnected-(J24-NC-Pad2)' || B.NetName == 'unconnected-(J27-NC-Pad2)') && !(A.NetName == '/12 POWER SUPPLY R0.4/AC_L' || A.NetName == '/12 POWER SUPPLY R0.4/AC_L_SMPS' || A.NetName == '/12 POWER SUPPLY R0.4/AC_N' || A.NetName == 'unconnected-(J24-NC-Pad2)' || A.NetName == 'unconnected-(J27-NC-Pad2)')))")
+  (constraint clearance (min 6mm))
+  (constraint creepage (min 8mm)))

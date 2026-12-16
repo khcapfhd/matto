@@ -1,0 +1,1084 @@
+** Drc report for HiPOWER_V_EX.kicad_pcb **
+** Created on 2026-12-15T13:41:38 **
+** Report includes: Errors, Warnings **
+
+** Found 73 DRC violations **
+[creepage]: 연면거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 연면거리 8.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(61.1000 mm, 38.2500 mm): PTH pad 2 [unconnected-(J27-NC-Pad2)] of J27
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+[creepage]: 연면거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 연면거리 8.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 43.7500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J27
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+[creepage]: 연면거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 연면거리 8.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 60.2500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J24
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+[creepage]: 연면거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 연면거리 8.0000 mm; 실제값 3.8039 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+[creepage]: 연면거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 연면거리 8.0000 mm; 실제값 3.8039 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+[creepage]: 연면거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 연면거리 8.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(61.1000 mm, 54.7500 mm): PTH pad 2 [unconnected-(J24-NC-Pad2)] of J24
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+[creepage]: 연면거리 위반 (규칙 'R056 MAINS internal review 3mm' 연면거리 3.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+    @(61.1000 mm, 38.2500 mm): PTH pad 2 [unconnected-(J27-NC-Pad2)] of J27
+[creepage]: 연면거리 위반 (규칙 'R056 MAINS internal review 3mm' 연면거리 3.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+    @(56.9000 mm, 43.7500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J27
+[creepage]: 연면거리 위반 (규칙 'R056 MAINS internal review 3mm' 연면거리 3.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(56.9000 mm, 60.2500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J24
+[creepage]: 연면거리 위반 (규칙 'R056 MAINS internal review 3mm' 연면거리 3.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 54.7500 mm): PTH pad 2 [unconnected-(J24-NC-Pad2)] of J24
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+    @(61.1000 mm, 54.7500 mm): PTH pad 2 [unconnected-(J24-NC-Pad2)] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+    @(56.9000 mm, 60.2500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+    @(61.1000 mm, 54.7500 mm): PTH pad 2 [unconnected-(J24-NC-Pad2)] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+    @(56.9000 mm, 60.2500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+    @(61.1000 mm, 54.7500 mm): PTH pad 2 [unconnected-(J24-NC-Pad2)] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+    @(56.9000 mm, 60.2500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+    @(61.1000 mm, 54.7500 mm): PTH pad 2 [unconnected-(J24-NC-Pad2)] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+    @(56.9000 mm, 60.2500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 3.8039 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(61.1000 mm, 54.7500 mm): PTH pad 2 [unconnected-(J24-NC-Pad2)] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(56.9000 mm, 60.2500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 3.8039 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(61.1000 mm, 54.7500 mm): PTH pad 2 [unconnected-(J24-NC-Pad2)] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(56.9000 mm, 60.2500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 3.8039 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(61.1000 mm, 54.7500 mm): PTH pad 2 [unconnected-(J24-NC-Pad2)] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(56.9000 mm, 60.2500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 3.8039 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(61.1000 mm, 54.7500 mm): PTH pad 2 [unconnected-(J24-NC-Pad2)] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(56.9000 mm, 60.2500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J24
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+    @(56.9000 mm, 43.7500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 3.8039 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+    @(61.1000 mm, 38.2500 mm): PTH pad 2 [unconnected-(J27-NC-Pad2)] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+    @(56.9000 mm, 43.7500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 3.8039 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+    @(61.1000 mm, 38.2500 mm): PTH pad 2 [unconnected-(J27-NC-Pad2)] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+    @(56.9000 mm, 43.7500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 3.8039 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+    @(61.1000 mm, 38.2500 mm): PTH pad 2 [unconnected-(J27-NC-Pad2)] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+    @(56.9000 mm, 43.7500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 3.8039 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS to other domains review 6mm 8mm' 공간거리 6.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS to other domains review 6mm 8mm; error
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+    @(61.1000 mm, 38.2500 mm): PTH pad 2 [unconnected-(J27-NC-Pad2)] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+    @(56.9000 mm, 43.7500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+    @(61.1000 mm, 38.2500 mm): PTH pad 2 [unconnected-(J27-NC-Pad2)] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+    @(56.9000 mm, 43.7500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+    @(61.1000 mm, 38.2500 mm): PTH pad 2 [unconnected-(J27-NC-Pad2)] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+    @(56.9000 mm, 43.7500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+    @(61.1000 mm, 38.2500 mm): PTH pad 2 [unconnected-(J27-NC-Pad2)] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 1.6000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+    @(56.9000 mm, 43.7500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J27
+[clearance]: 공간거리 위반 (규칙 'R056 MAINS internal review 3mm' 공간거리 3.0000 mm; 실제값 2.9000 mm)
+    Rule: R056 MAINS internal review 3mm; error
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+    @(61.1000 mm, 38.2500 mm): PTH pad 2 [unconnected-(J27-NC-Pad2)] of J27
+[track_width]: 배선 폭 (규칙 'R056 signal track width review' 최소 폭 0.2500 mm; 실제 값 0.2000 mm)
+    Rule: R056 signal track width review; error
+    @(93.0000 mm, 94.3375 mm): Track [/ADC_FAULT_GPIO] on F.Cu, length 1.0375 mm
+[track_width]: 배선 폭 (규칙 'R056 signal track width review' 최소 폭 0.2500 mm; 실제 값 0.2000 mm)
+    Rule: R056 signal track width review; error
+    @(93.0000 mm, 95.3750 mm): Track [/ADC_FAULT_GPIO] on F.Cu, length 0.5303 mm
+[track_width]: 배선 폭 (규칙 'R056 signal track width review' 최소 폭 0.2500 mm; 실제 값 0.2000 mm)
+    Rule: R056 signal track width review; error
+    @(88.0000 mm, 109.6625 mm): Track [/CLK_16M] on F.Cu, length 1.6625 mm
+[track_width]: 배선 폭 (규칙 'R056 signal track width review' 최소 폭 0.2500 mm; 실제 값 0.2000 mm)
+    Rule: R056 signal track width review; error
+    @(82.3375 mm, 103.0000 mm): Track [/LOOP_EN_GPIO] on F.Cu, length 1.6625 mm
+[track_width]: 배선 폭 (규칙 'R056 signal track width review' 최소 폭 0.2500 mm; 실제 값 0.2000 mm)
+    Rule: R056 signal track width review; error
+    @(87.0000 mm, 109.6625 mm): Track [/GND] on F.Cu, length 1.6625 mm
+[track_width]: 배선 폭 (규칙 'R056 signal track width review' 최소 폭 0.2500 mm; 실제 값 0.2000 mm)
+    Rule: R056 signal track width review; error
+    @(82.3375 mm, 101.0000 mm): Track [/GND] on F.Cu, length 1.6625 mm
+[track_width]: 배선 폭 (규칙 'R056 signal track width review' 최소 폭 0.2500 mm; 실제 값 0.2000 mm)
+    Rule: R056 signal track width review; error
+    @(97.6625 mm, 102.5000 mm): Track [/GND] on F.Cu, length 1.6625 mm
+[track_width]: 배선 폭 (규칙 'R056 signal track width review' 최소 폭 0.2500 mm; 실제 값 0.2000 mm)
+    Rule: R056 signal track width review; error
+    @(93.5000 mm, 94.3375 mm): Track [/GND] on F.Cu, length 1.4625 mm
+[track_width]: 배선 폭 (규칙 'R056 signal track width review' 최소 폭 0.2500 mm; 실제 값 0.2000 mm)
+    Rule: R056 signal track width review; error
+    @(84.5000 mm, 94.3375 mm): Track [/GND] on F.Cu, length 1.6625 mm
+[track_width]: 배선 폭 (규칙 'R056 rail width +5V' 최소 폭 0.8000 mm; 실제 값 0.2000 mm)
+    Rule: R056 rail width +5V; error
+    @(86.5000 mm, 108.0000 mm): Track [/+5V] on F.Cu, length 0.2500 mm
+[track_width]: 배선 폭 (규칙 'R056 rail width +5V' 최소 폭 0.8000 mm; 실제 값 0.2000 mm)
+    Rule: R056 rail width +5V; error
+    @(86.5000 mm, 107.7500 mm): Track [/+5V] on F.Cu, length 0.5303 mm
+[track_width]: 배선 폭 (규칙 'R056 rail width +5V' 최소 폭 0.8000 mm; 실제 값 0.2000 mm)
+    Rule: R056 rail width +5V; error
+    @(86.1250 mm, 107.3750 mm): Track [/+5V] on F.Cu, length 0.7500 mm
+[track_width]: 배선 폭 (규칙 'R056 rail width +5V' 최소 폭 0.8000 mm; 실제 값 0.2000 mm)
+    Rule: R056 rail width +5V; error
+    @(86.5000 mm, 109.6625 mm): Track [/+5V] on F.Cu, length 1.6625 mm
+[track_width]: 배선 폭 (규칙 'R056 rail width +5V' 최소 폭 0.8000 mm; 실제 값 0.2000 mm)
+    Rule: R056 rail width +5V; error
+    @(84.0000 mm, 100.5000 mm): Track [/+5V] on F.Cu, length 0.5000 mm
+[track_width]: 배선 폭 (규칙 'R056 rail width +5V' 최소 폭 0.8000 mm; 실제 값 0.2000 mm)
+    Rule: R056 rail width +5V; error
+    @(84.5000 mm, 100.5000 mm): Track [/+5V] on F.Cu, length 0.1768 mm
+[track_width]: 배선 폭 (규칙 'R056 rail width +5V' 최소 폭 0.8000 mm; 실제 값 0.2000 mm)
+    Rule: R056 rail width +5V; error
+    @(82.3375 mm, 100.5000 mm): Track [/+5V] on F.Cu, length 1.6625 mm
+[track_width]: 배선 폭 (규칙 'R056 rail width +5V' 최소 폭 0.8000 mm; 실제 값 0.2000 mm)
+    Rule: R056 rail width +5V; error
+    @(96.0000 mm, 103.0000 mm): Track [/+5V] on F.Cu, length 0.2500 mm
+[track_width]: 배선 폭 (규칙 'R056 rail width +5V' 최소 폭 0.8000 mm; 실제 값 0.2000 mm)
+    Rule: R056 rail width +5V; error
+    @(95.7500 mm, 103.0000 mm): Track [/+5V] on F.Cu, length 0.5303 mm
+[track_width]: 배선 폭 (규칙 'R056 rail width +5V' 최소 폭 0.8000 mm; 실제 값 0.2000 mm)
+    Rule: R056 rail width +5V; error
+    @(97.6625 mm, 103.0000 mm): Track [/+5V] on F.Cu, length 1.6625 mm
+[track_width]: 배선 폭 (규칙 'R056 rail width +5V' 최소 폭 0.8000 mm; 실제 값 0.2000 mm)
+    Rule: R056 rail width +5V; error
+    @(94.0000 mm, 96.0000 mm): Track [/+5V] on F.Cu, length 1.0607 mm
+[track_width]: 배선 폭 (규칙 'R056 rail width +5V' 최소 폭 0.8000 mm; 실제 값 0.2000 mm)
+    Rule: R056 rail width +5V; error
+    @(94.0000 mm, 94.3375 mm): Track [/+5V] on F.Cu, length 1.6625 mm
+[track_width]: 배선 폭 (규칙 'R056 signal track width review' 최소 폭 0.2500 mm; 실제 값 0.2000 mm)
+    Rule: R056 signal track width review; error
+    @(86.0000 mm, 109.6625 mm): Track [/RESET_N] on F.Cu, length 1.6625 mm
+[lib_footprint_issues]: 현재 구성에 풋프린트 라이브러리 'R05_ENVELOPE'이(가) 포함되어 있지 않습니다
+    Local override; warning
+    @(72.0000 mm, 82.0000 mm): Footprint LF1
+
+** Found 179 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(53.0000 mm, 88.6000 mm): Pad 2 [/GND] of C72 on F.Cu
+    @(58.5500 mm, 95.5000 mm): PTH pad 3 [/GND] of J102
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(68.1625 mm, 141.0500 mm): Pad 1 [/GND] of Q250 on F.Cu
+    @(70.5000 mm, 150.5000 mm): PTH pad 2 [/GND] of J105
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(73.7000 mm, 88.5000 mm): Pad 2 [/GND] of U25 on B.Cu
+    @(75.5000 mm, 88.6250 mm): Via [/GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.7000 mm, 111.1750 mm): Pad 2 [/GND] of U22 on F.Cu
+    @(75.7000 mm, 111.8250 mm): Pad 3 [/GND] of U22 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.9500 mm, 85.5000 mm): Pad 2 [/GND] of C77 on B.Cu
+    @(75.5000 mm, 88.6250 mm): Via [/GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.5000 mm, 105.8200 mm): Pad 4 [/GND] of U23 on F.Cu
+    @(77.5000 mm, 107.5000 mm): Track [/GND] on F.Cu, length 1.1250 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.2000 mm, 104.2500 mm): Pad 2 [/GND] of C44 on B.Cu
+    @(77.0000 mm, 104.1800 mm): Pad 6 [/GND] of U23 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.0000 mm, 78.5000 mm): Track [/GND] on F.Cu, length 1.2500 mm
+    @(87.6500 mm, 74.7500 mm): Pad 2 [/GND] of C74 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(86.5000 mm, 150.5000 mm): PTH pad 18 [/GND] of J105
+    @(88.5000 mm, 150.5000 mm): PTH pad 20 [/GND] of J105
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(88.5000 mm, 150.5000 mm): PTH pad 20 [/GND] of J105
+    @(92.5000 mm, 150.5000 mm): PTH pad 24 [/GND] of J105
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(95.6625 mm, 141.0500 mm): Pad 1 [/GND] of Q8 on F.Cu
+    @(92.5000 mm, 150.5000 mm): PTH pad 24 [/GND] of J105
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(88.0000 mm, 94.3375 mm): Pad 92 [/OUTPUT_E] of U9 on F.Cu
+    @(101.3750 mm, 95.0000 mm): Track [/OUTPUT_E] on F.Cu, length 4.9497 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(70.1750 mm, 117.2675 mm): Pad 14 [/+5V] of U19 on F.Cu
+    @(70.2500 mm, 118.2500 mm): Track [/+5V] on B.Cu, length 1.7500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(70.5000 mm, 148.5000 mm): PTH pad 1 [/+5V] of J105
+    @(51.5000 mm, 89.0000 mm): Zone 'R0525_LV_2' [/+5V] on In2.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.5500 mm, 107.5000 mm): Pad 1 [/+5V] of C75 on F.Cu
+    @(70.8375 mm, 106.7500 mm): Pad 1 [/+5V] of L2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.5500 mm, 107.5000 mm): Pad 1 [/+5V] of C75 on F.Cu
+    @(78.3000 mm, 111.8250 mm): Pad 6 [/+5V] of U22 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.0000 mm, 104.1800 mm): Pad 8 [/+5V] of U23 on F.Cu
+    @(76.5000 mm, 104.1800 mm): Pad 7 [/+5V] of U23 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.5000 mm, 104.1800 mm): Pad 7 [/+5V] of U23 on F.Cu
+    @(77.0000 mm, 105.8200 mm): Pad 5 [/+5V] of U23 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.0000 mm, 105.8200 mm): Pad 5 [/+5V] of U23 on F.Cu
+    @(75.5500 mm, 107.5000 mm): Pad 1 [/+5V] of C75 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.3000 mm, 111.8250 mm): Pad 6 [/+5V] of U22 on F.Cu
+    @(80.5000 mm, 114.2500 mm): Via [/+5V] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.0000 mm, 132.0000 mm): Track [/+5V] on F.Cu, length 1.2500 mm
+    @(95.3000 mm, 132.0000 mm): Pad 5 [/+5V] of U27 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(64.7500 mm, 112.9875 mm): Pad 2 [/RESET_N] of R216 on F.Cu
+    @(83.3750 mm, 110.5000 mm): Track [/RESET_N] on F.Cu, length 0.8839 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(70.1750 mm, 90.1625 mm): Pad 8 [/+24V] of U2 on F.Cu
+    @(84.3500 mm, 74.7500 mm): Pad 1 [/+24V] of C74 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.6250 mm, 77.6250 mm): Track [/+24V] on F.Cu, length 1.7500 mm
+    @(84.3500 mm, 74.7500 mm): Pad 1 [/+24V] of C74 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.0000 mm, 62.0000 mm): Track [/+24V] on F.Cu, length 7.0000 mm
+    @(94.6750 mm, 77.6625 mm): Pad 8 [/+24V] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(64.9875 mm, 124.7500 mm): Pad 1 [/KEY_LOCAL_K] of RS8 on B.Cu
+    @(88.2700 mm, 126.1500 mm): Pad 2 [/KEY_LOCAL_K] of U20 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.0000 mm, 104.1800 mm): Pad 10 [/CMD_FILT] of U23 on F.Cu
+    @(80.7500 mm, 92.8125 mm): Pad 1 [/CMD_FILT] of R31 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.0000 mm, 104.1800 mm): Pad 10 [/CMD_FILT] of U23 on F.Cu
+    @(82.0500 mm, 115.4750 mm): Pad 1 [/CMD_FILT] of C48 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(80.7500 mm, 92.8125 mm): Pad 1 [/CMD_FILT] of R31 on B.Cu
+    @(73.7000 mm, 87.5500 mm): Pad 3 [/CMD_FILT] of U25 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.9725 mm, 91.8500 mm): Pad 2 [/FB_D4] of D108 on B.Cu
+    @(111.3500 mm, 122.9275 mm): Pad 1 [/FB_D4] of D109 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.9725 mm, 97.8500 mm): Pad 1 [/FB_D3] of D110 on F.Cu
+    @(111.3500 mm, 119.4275 mm): Pad 2 [/FB_D3] of D109 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(67.2500 mm, 105.7500 mm): Pad 2 [/INPUTG] of TVS1 on F.Cu
+    @(78.5000 mm, 93.7775 mm): Pad 1 [/INPUTG] of D114 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.5000 mm, 93.7775 mm): Pad 1 [/INPUTG] of D114 on F.Cu
+    @(58.5500 mm, 79.0000 mm): PTH pad 4 [/INPUTG] of J101
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.7500 mm, 103.8125 mm): Pad 1 [/+12V] of RS5 on B.Cu
+    @(64.2500 mm, 118.3125 mm): Pad 1 [/+12V] of RS2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.3750 mm, 80.2500 mm): Track [/+12V] on B.Cu, length 4.5962 mm
+    @(127.8750 mm, 54.5000 mm): Track [/+12V] on F.Cu, length 6.5407 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.3375 mm, 104.5000 mm): Pad 18 [/BDFR] of U9 on F.Cu
+    @(91.5550 mm, 127.1500 mm): Pad 1 [/BDFR] of PC1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(92.8250 mm, 127.1500 mm): Pad 2 [/BD_FR_K] of PC1 on F.Cu
+    @(103.9875 mm, 139.7500 mm): Pad 1 [/BD_FR_K] of R14 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.3375 mm, 105.0000 mm): Pad 19 [/BDSVON] of U9 on F.Cu
+    @(94.0950 mm, 127.1500 mm): Pad 3 [/BDSVON] of PC1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.3375 mm, 107.0000 mm): Pad 23 [/BDBRK] of U9 on F.Cu
+    @(96.6350 mm, 127.1500 mm): Pad 5 [/BDBRK] of PC1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.9050 mm, 127.1500 mm): Pad 6 [/BD_BRK_K] of PC1 on F.Cu
+    @(107.9875 mm, 141.2500 mm): Pad 1 [/BD_BRK_K] of R16 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.3375 mm, 107.5000 mm): Pad 24 [/BDRST] of U9 on F.Cu
+    @(99.1750 mm, 127.1500 mm): Pad 7 [/BDRST] of PC1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.7500 mm, 150.0500 mm): PTH pad 11 [/BD_COMMON] of J103
+    @(100.0000 mm, 121.6250 mm): Track [/BD_COMMON] on F.Cu, length 0.3536 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(99.1750 mm, 120.8500 mm): Pad 10 [/BD_RST] of PC1 on F.Cu
+    @(139.2500 mm, 150.0500 mm): PTH pad 12 [/BD_RST] of J103
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(96.6350 mm, 120.8500 mm): Pad 12 [/BD_BRK] of PC1 on F.Cu
+    @(124.2500 mm, 150.0500 mm): PTH pad 6 [/BD_BRK] of J103
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.0950 mm, 120.8500 mm): Pad 14 [/BD_SVON] of PC1 on F.Cu
+    @(121.7500 mm, 150.0500 mm): PTH pad 5 [/BD_SVON] of J103
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(91.5550 mm, 120.8500 mm): Pad 16 [/BD_FR] of PC1 on F.Cu
+    @(119.2500 mm, 150.0500 mm): PTH pad 4 [/BD_FR] of J103
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.4875 mm, 110.2500 mm): Pad 1 [/KEY_REMOTE_K] of RS10 on B.Cu
+    @(106.7700 mm, 133.1500 mm): Pad 2 [/KEY_REMOTE_K] of U21 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.5500 mm, 86.5000 mm): PTH pad 1 [/IOUT] of J101
+    @(80.7500 mm, 94.9875 mm): Pad 2 [/IOUT] of R52 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.5500 mm, 84.0000 mm): PTH pad 2 [/IOUT_RETURN] of J101
+    @(84.2500 mm, 88.8125 mm): Pad 1 [/IOUT_RETURN] of R39 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.5500 mm, 81.5000 mm): PTH pad 3 [/IN_4_20MA] of J101
+    @(67.2500 mm, 110.2500 mm): Pad 1 [/IN_4_20MA] of TVS1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.8625 mm, 92.1375 mm): Pad 1 [/ADC_CMD_VDD] of U13 on F.Cu
+    @(72.2500 mm, 93.2000 mm): Pad 1 [/ADC_CMD_VDD] of C46 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.3000 mm, 89.4500 mm): Pad 5 [/ADC_CMD_VDD] of U25 on B.Cu
+    @(74.0500 mm, 85.5000 mm): Pad 1 [/ADC_CMD_VDD] of C77 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(63.9875 mm, 140.2500 mm): Pad 1 [/B_RLY4] of R230 on F.Cu
+    @(111.7500 mm, 139.4875 mm): Pad 2 [/B_RLY4] of R220 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.7500 mm, 139.4875 mm): Pad 2 [/B_RLY4] of R220 on F.Cu
+    @(99.6625 mm, 81.4500 mm): Pad 2 [/B_RLY4] of Q4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.7000 mm, 112.4750 mm): Pad 4 [/CMD_PRE_PROT] of U22 on F.Cu
+    @(83.0000 mm, 91.2775 mm): Pad 1 [/CMD_PRE_PROT] of D17 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(66.3500 mm, 102.8125 mm): Pad 1 [/FB_COL] of R51 on F.Cu
+    @(76.8500 mm, 99.7225 mm): Pad 2 [/FB_COL] of Q12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.8500 mm, 99.7225 mm): Pad 2 [/FB_COL] of Q12 on F.Cu
+    @(83.7500 mm, 92.8125 mm): Pad 1 [/FB_COL] of R48 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.8750 mm, 94.0000 mm): Track [/CMD_ADC] on F.Cu, length 1.7678 mm
+    @(71.9125 mm, 89.0000 mm): Pad 2 [/CMD_ADC] of R270 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(73.1375 mm, 108.0375 mm): Pad 4 [/SCLK] of U12 on F.Cu
+    @(110.1375 mm, 136.0875 mm): Pad 5 [/SCLK] of U17 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.1375 mm, 94.0375 mm): Pad 4 [/SCLK] of U13 on F.Cu
+    @(73.1375 mm, 108.0375 mm): Pad 4 [/SCLK] of U12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(85.5000 mm, 94.3375 mm): Pad 97 [/SCLK] of U9 on F.Cu
+    @(75.1375 mm, 94.0375 mm): Pad 4 [/SCLK] of U13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.1375 mm, 85.0875 mm): Pad 5 [/SCLK] of U14 on F.Cu
+    @(85.5000 mm, 94.3375 mm): Pad 97 [/SCLK] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.1375 mm, 93.0875 mm): Pad 5 [/ADCD] of U13 on F.Cu
+    @(73.1375 mm, 107.0875 mm): Pad 5 [/ADCD] of U12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(86.0000 mm, 94.3375 mm): Pad 96 [/ADCD] of U9 on F.Cu
+    @(75.1375 mm, 93.0875 mm): Pad 5 [/ADCD] of U13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.1375 mm, 92.1375 mm): Pad 6 [/INPUT_E] of U13 on F.Cu
+    @(62.9125 mm, 91.5000 mm): Pad 2 [/INPUT_E] of R263 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.0000 mm, 94.3375 mm): Pad 94 [/INPUT_E] of U9 on F.Cu
+    @(75.1375 mm, 92.1375 mm): Pad 6 [/INPUT_E] of U13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.0000 mm, 94.3375 mm): Pad 100 [/AVCC] of U9 on F.Cu
+    @(73.5500 mm, 89.8375 mm): Pad 1 [/AVCC] of C218 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.8000 mm, 95.2500 mm): Pad 1 [/AVCC] of C207 on B.Cu
+    @(84.0000 mm, 94.3375 mm): Pad 100 [/AVCC] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.8000 mm, 95.2500 mm): Pad 1 [/AVCC] of C207 on B.Cu
+    @(111.2500 mm, 96.4875 mm): Pad 2 [/AVCC] of R206 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.3375 mm, 97.5000 mm): Pad 4 [/K_OPEN] of U9 on F.Cu
+    @(58.5500 mm, 125.2500 mm): PTH pad 1 [/K_OPEN] of J104
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(112.7500 mm, 133.9875 mm): Pad 2 [/K_OPEN] of R13 on F.Cu
+    @(82.3375 mm, 97.5000 mm): Pad 4 [/K_OPEN] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.5500 mm, 122.7500 mm): PTH pad 2 [/K_CLOSE] of J104
+    @(83.3125 mm, 116.2500 mm): Pad 2 [/K_CLOSE] of R7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(83.3125 mm, 116.2500 mm): Pad 2 [/K_CLOSE] of R7 on B.Cu
+    @(82.3375 mm, 98.0000 mm): Pad 5 [/K_CLOSE] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(70.1250 mm, 119.7500 mm): Track [/K_STOP] on F.Cu, length 1.5000 mm
+    @(82.3375 mm, 98.5000 mm): Pad 6 [/K_STOP] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.3375 mm, 99.0000 mm): Pad 7 [/K_RST_FUNC] of U9 on F.Cu
+    @(70.2500 mm, 116.4875 mm): Pad 2 [/K_RST_FUNC] of R3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.5500 mm, 115.2500 mm): PTH pad 5 [/K_REMOTE] of J104
+    @(83.2500 mm, 110.2500 mm): Track [/K_REMOTE] on B.Cu, length 3.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.3375 mm, 99.5000 mm): Pad 8 [/K_REMOTE] of U9 on F.Cu
+    @(83.2500 mm, 110.2500 mm): Track [/K_REMOTE] on B.Cu, length 3.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(67.2500 mm, 120.4875 mm): Pad 2 [/K_LOCAL] of R1 on B.Cu
+    @(58.5500 mm, 112.7500 mm): PTH pad 6 [/K_LOCAL] of J104
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(67.2500 mm, 120.4875 mm): Pad 2 [/K_LOCAL] of R1 on B.Cu
+    @(82.3375 mm, 100.0000 mm): Pad 9 [/K_LOCAL] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.3375 mm, 105.5000 mm): Pad 20 [/ISP_SCK] of U9 on F.Cu
+    @(106.7250 mm, 111.0000 mm): PTH pad 5 [/ISP_SCK] of J19
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.3375 mm, 106.0000 mm): Pad 21 [/ISP_MOSI] of U9 on F.Cu
+    @(109.2650 mm, 111.0000 mm): PTH pad 6 [/ISP_MOSI] of J19
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.3375 mm, 106.5000 mm): Pad 22 [/ISP_MISO] of U9 on F.Cu
+    @(106.7250 mm, 108.4600 mm): PTH pad 3 [/ISP_MISO] of J19
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.3375 mm, 108.0000 mm): Pad 25 [/BD_FAULT] of U9 on F.Cu
+    @(95.9875 mm, 141.2500 mm): Pad 1 [/BD_FAULT] of R45 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.5000 mm, 118.5000 mm): Track [/MODE] on B.Cu, length 6.7500 mm
+    @(84.0000 mm, 109.6625 mm): Pad 26 [/MODE] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.5000 mm, 109.6625 mm): Pad 27 [/STOP] of U9 on F.Cu
+    @(85.7500 mm, 115.5000 mm): Track [/STOP] on B.Cu, length 0.7071 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(64.9875 mm, 113.7500 mm): Pad 1 [/OPEN] of R18 on B.Cu
+    @(82.4450 mm, 118.8500 mm): Pad 9 [/OPEN] of PC2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.4450 mm, 118.8500 mm): Pad 9 [/OPEN] of PC2 on F.Cu
+    @(85.0000 mm, 109.6625 mm): Pad 28 [/OPEN] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(85.5000 mm, 109.6625 mm): Pad 29 [/CLOSE] of U9 on F.Cu
+    @(81.7500 mm, 107.8125 mm): Pad 1 [/CLOSE] of R19 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(80.5000 mm, 150.5000 mm): PTH pad 12 [/LCD_CS2] of J105
+    @(88.5000 mm, 109.6625 mm): Pad 35 [/LCD_CS2] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.5000 mm, 148.5000 mm): PTH pad 13 [/LCD_CS1] of J105
+    @(89.0000 mm, 109.6625 mm): Pad 36 [/LCD_CS1] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.5000 mm, 150.5000 mm): PTH pad 14 [/LCD_RST] of J105
+    @(89.5000 mm, 109.6625 mm): Pad 37 [/LCD_RST] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.5000 mm, 148.5000 mm): PTH pad 15 [/LCD_RW] of J105
+    @(90.0000 mm, 109.6625 mm): Pad 38 [/LCD_RW] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.5000 mm, 150.5000 mm): PTH pad 16 [/LCD_DI] of J105
+    @(90.5000 mm, 109.6625 mm): Pad 39 [/LCD_DI] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(86.5000 mm, 148.5000 mm): PTH pad 17 [/LCD_E] of J105
+    @(91.0000 mm, 109.6625 mm): Pad 40 [/LCD_E] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(73.9875 mm, 141.2500 mm): Pad 1 [/LD_FO] of R240 on B.Cu
+    @(97.6625 mm, 107.0000 mm): Pad 53 [/LD_FO] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.9875 mm, 141.2500 mm): Pad 1 [/LD_FC] of R241 on B.Cu
+    @(97.6625 mm, 106.5000 mm): Pad 54 [/LD_FC] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(65.7500 mm, 139.8125 mm): Pad 1 [/LD_MON] of R242 on B.Cu
+    @(97.6625 mm, 106.0000 mm): Pad 55 [/LD_MON] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(90.5000 mm, 148.5000 mm): PTH pad 21 [/LED_R_HW] of J105
+    @(97.6625 mm, 105.5000 mm): Pad 56 [/LED_R_HW] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(90.5000 mm, 150.5000 mm): PTH pad 22 [/LED_G_HW] of J105
+    @(97.6625 mm, 105.0000 mm): Pad 57 [/LED_G_HW] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(92.5000 mm, 148.5000 mm): PTH pad 23 [/LED_Y] of J105
+    @(97.6625 mm, 104.5000 mm): Pad 58 [/LED_Y] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(80.5000 mm, 148.5000 mm): PTH pad 11 [/DATA7] of J105
+    @(97.6625 mm, 98.0000 mm): Pad 71 [/DATA7] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.5000 mm, 150.5000 mm): PTH pad 10 [/DATA6] of J105
+    @(97.6625 mm, 97.5000 mm): Pad 72 [/DATA6] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.5000 mm, 148.5000 mm): PTH pad 9 [/DATA5] of J105
+    @(97.6625 mm, 97.0000 mm): Pad 73 [/DATA5] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.5000 mm, 150.5000 mm): PTH pad 8 [/DATA4] of J105
+    @(97.6625 mm, 96.5000 mm): Pad 74 [/DATA4] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.5000 mm, 148.5000 mm): PTH pad 7 [/DATA3] of J105
+    @(97.6625 mm, 96.0000 mm): Pad 75 [/DATA3] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.5000 mm, 150.5000 mm): PTH pad 6 [/DATA2] of J105
+    @(96.0000 mm, 94.3375 mm): Pad 76 [/DATA2] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.5000 mm, 148.5000 mm): PTH pad 5 [/DATA1] of J105
+    @(95.5000 mm, 94.3375 mm): Pad 77 [/DATA1] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.5000 mm, 150.5000 mm): PTH pad 4 [/DATA0] of J105
+    @(95.0000 mm, 94.3375 mm): Pad 78 [/DATA0] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(65.9875 mm, 142.2500 mm): Pad 1 [/BUZZER_EN] of R250 on B.Cu
+    @(92.5000 mm, 94.3375 mm): Pad 83 [/BUZZER_EN] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(92.0000 mm, 94.3375 mm): Pad 84 [/OR_FF] of U9 on F.Cu
+    @(111.2500 mm, 124.3125 mm): Pad 1 [/OR_FF] of R224 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(91.5000 mm, 94.3375 mm): Pad 85 [/OR_FFC] of U9 on F.Cu
+    @(103.2500 mm, 113.8125 mm): Pad 1 [/OR_FFC] of R223 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(91.0000 mm, 94.3375 mm): Pad 86 [/OR_FFO] of U9 on F.Cu
+    @(105.9875 mm, 102.2500 mm): Pad 1 [/OR_FFO] of R222 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(90.5000 mm, 94.3375 mm): Pad 87 [/OR_R] of U9 on F.Cu
+    @(111.7500 mm, 141.3125 mm): Pad 1 [/OR_R] of R220 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(89.5000 mm, 94.3375 mm): Pad 89 [/BACK] of U9 on F.Cu
+    @(139.5000 mm, 73.9125 mm): Pad 1 [/BACK] of R301 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.5000 mm, 73.9125 mm): Pad 1 [/BACK] of R301 on F.Cu
+    @(141.8625 mm, 72.4500 mm): Pad 3 [/BACK] of U304 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.6250 mm, 134.3750 mm): Track [/BLDC_E] on F.Cu, length 1.5000 mm
+    @(89.0000 mm, 94.3375 mm): Pad 90 [/BLDC_E] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.5000 mm, 94.3375 mm): Pad 93 [/DACD] of U9 on F.Cu
+    @(110.1375 mm, 137.0375 mm): Pad 4 [/DACD] of U17 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.1375 mm, 86.0375 mm): Pad 4 [/DACD] of U14 on F.Cu
+    @(87.5000 mm, 94.3375 mm): Pad 93 [/DACD] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(73.1375 mm, 106.1375 mm): Pad 6 [/POTEN_E] of U12 on F.Cu
+    @(72.4125 mm, 112.5000 mm): Pad 2 [/POTEN_E] of R264 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(86.5000 mm, 94.3375 mm): Pad 95 [/POTEN_E] of U9 on F.Cu
+    @(73.1375 mm, 106.1375 mm): Pad 6 [/POTEN_E] of U12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(85.0000 mm, 94.3375 mm): Pad 98 [/AREF] of U9 on F.Cu
+    @(85.8000 mm, 93.0000 mm): Pad 1 [/AREF] of C208 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(63.9125 mm, 105.0000 mm): Pad 2 [/POS_PROT_IN] of R261 on F.Cu
+    @(75.5000 mm, 105.8200 mm): Pad 2 [/POS_PROT_IN] of U23 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.2500 mm, 88.8125 mm): Pad 1 [/FB_BUF] of R46 on B.Cu
+    @(65.2500 mm, 90.1250 mm): Track [/FB_BUF] on F.Cu, length 1.2500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(65.2250 mm, 92.7025 mm): Pad 3 [/FB_VIN] of U2 on F.Cu
+    @(100.0000 mm, 89.0000 mm): Track [/FB_VIN] on F.Cu, length 1.7678 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(65.2250 mm, 117.2675 mm): Pad 1 [/TIMER_QUAL] of U19 on F.Cu
+    @(92.7000 mm, 131.0500 mm): Pad 1 [/TIMER_QUAL] of U27 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.9000 mm, 38.2500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J27
+    @(56.9000 mm, 54.7500 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/PE_CHASSIS] of J24
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.9000 mm, 43.7500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J27
+    @(56.9000 mm, 60.2500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J24
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.9000 mm, 60.2500 mm): PTH pad 3 [/12 POWER SUPPLY R0.4/AC_N] of J24
+    @(63.0000 mm, 68.9000 mm): PTH pad 2 [/12 POWER SUPPLY R0.4/AC_N] of RV301
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(63.0000 mm, 68.9000 mm): PTH pad 2 [/12 POWER SUPPLY R0.4/AC_N] of RV301
+    @(70.7000 mm, 59.9000 mm): PTH pad 2 [/12 POWER SUPPLY R0.4/AC_N] of PS301
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(61.1000 mm, 43.7500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J27
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(61.1000 mm, 60.2500 mm): PTH pad 4 [/12 POWER SUPPLY R0.4/AC_L] of J24
+    @(69.6000 mm, 66.9000 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/AC_L] of F301
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.3225 mm, 101.5000 mm): Pad 2 [/COIL_RLY6] of D222 on F.Cu
+    @(102.0375 mm, 142.0000 mm): Pad 3 [/COIL_RLY6] of Q6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.7700 mm, 144.1500 mm): Pad 2 [/BD_ALM] of U18 on F.Cu
+    @(144.2500 mm, 150.0500 mm): PTH pad 14 [/BD_ALM] of J103
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.0000 mm, 105.8200 mm): Pad 3 [/ADC_FAULT_N] of U23 on F.Cu
+    @(84.6250 mm, 113.7500 mm): Track [/ADC_FAULT_N] on B.Cu, length 7.1250 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(73.5550 mm, 125.1500 mm): Pad 1 [/EXT_MODE_A] of PC2 on F.Cu
+    @(81.7500 mm, 101.9875 mm): Pad 2 [/EXT_MODE_A] of RS5 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.0950 mm, 125.1500 mm): Pad 3 [/EXT_STOP_A] of PC2 on F.Cu
+    @(88.7500 mm, 108.4875 mm): Pad 2 [/EXT_STOP_A] of RS4 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.6350 mm, 125.1500 mm): Pad 5 [/EXT_CLOSE_A] of PC2 on F.Cu
+    @(85.7500 mm, 108.4875 mm): Pad 2 [/EXT_CLOSE_A] of RS3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(64.2500 mm, 116.4875 mm): Pad 2 [/EXT_OPEN_A] of RS2 on B.Cu
+    @(81.1750 mm, 125.1500 mm): Pad 7 [/EXT_OPEN_A] of PC2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.5500 mm, 142.0000 mm): PTH pad 1 [/E_OPEN] of J30
+    @(82.4450 mm, 125.1500 mm): Pad 8 [/E_OPEN] of PC2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(68.9125 mm, 113.0000 mm): Pad 2 [/LOOP_FAULT_BASE] of R272 on F.Cu
+    @(88.0875 mm, 117.0000 mm): Pad 1 [/LOOP_FAULT_BASE] of R273 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(144.1375 mm, 72.4500 mm): Pad 4 [/12 POWER SUPPLY R0.4/LCD_CT] of U304 on F.Cu
+    @(146.5000 mm, 74.9500 mm): Pad 1 [/12 POWER SUPPLY R0.4/LCD_CT] of C309 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(88.5000 mm, 148.5000 mm): PTH pad 19 [/LCD_POWER] of J105
+    @(149.0000 mm, 74.4500 mm): Pad 1 [/LCD_POWER] of C310 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(149.0000 mm, 74.4500 mm): Pad 1 [/LCD_POWER] of C310 on F.Cu
+    @(144.1375 mm, 70.5500 mm): Pad 6 [/LCD_POWER] of U304 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(103.0500 mm, 116.9750 mm): Pad 1 [/BD_CMD] of C66 on F.Cu
+    @(108.2500 mm, 133.9875 mm): Pad 2 [/BD_CMD] of R44 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.4875 mm, 100.7500 mm): Pad 1 [/FB_DRIVE] of R50 on B.Cu
+    @(89.7250 mm, 77.6625 mm): Pad 1 [/FB_DRIVE] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(70.4875 mm, 98.2500 mm): Pad 1 [/FB_SUM] of R49 on B.Cu
+    @(81.2500 mm, 86.5000 mm): Track [/FB_SUM] on B.Cu, length 0.5000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.4875 mm, 99.2500 mm): Pad 1 [/FB_DIV] of R47 on B.Cu
+    @(83.8750 mm, 91.0000 mm): Track [/FB_DIV] on B.Cu, length 0.1250 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.9725 mm, 94.8500 mm): Pad 2 [/FB_R51_OUT] of D113 on B.Cu
+    @(66.3500 mm, 96.8875 mm): Pad 2 [/FB_R51_OUT] of R51 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.3125 mm, 98.2500 mm): Pad 2 [/FB_SENSE_BUF] of R49 on B.Cu
+    @(94.6250 mm, 80.2500 mm): Track [/FB_SENSE_BUF] on F.Cu, length 1.3750 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.3000 mm, 111.1750 mm): Pad 7 [/LOOP_EN] of U22 on F.Cu
+    @(90.6625 mm, 102.2500 mm): Pad 2 [/LOOP_EN] of R276 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.1250 mm, 111.7500 mm): Track [/COIL_RLY7] on B.Cu, length 6.8943 mm
+    @(98.0375 mm, 90.5000 mm): Pad 3 [/COIL_RLY7] of Q7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.5600 mm, 111.7000 mm): PTH pad 3 [/FFCC] of K7
+    @(149.5500 mm, 121.7500 mm): PTH pad 9 [/FFCC] of J21
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.6000 mm, 111.7000 mm): PTH pad 4 [/FFCB] of K7
+    @(149.5500 mm, 124.2500 mm): PTH pad 8 [/FFCB] of J21
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(130.5200 mm, 111.7000 mm): PTH pad 5 [/FFCA] of K7
+    @(149.5500 mm, 126.7500 mm): PTH pad 7 [/FFCA] of J21
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(130.5200 mm, 80.2000 mm): PTH pad 5 [/RL] of K4
+    @(149.5500 mm, 84.2500 mm): PTH pad 10 [/RL] of J20
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.6000 mm, 80.2000 mm): PTH pad 4 [/RR] of K4
+    @(149.5500 mm, 81.7500 mm): PTH pad 11 [/RR] of J20
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.5600 mm, 80.2000 mm): PTH pad 3 [/RC] of K4
+    @(149.5500 mm, 79.2500 mm): PTH pad 12 [/RC] of J20
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(70.7000 mm, 39.1000 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/AC_L_SMPS] of PS301
+    @(55.5000 mm, 68.9000 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/AC_L_SMPS] of RV301
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(95.0000 mm, 66.9000 mm): PTH pad 2 [/12 POWER SUPPLY R0.4/AC_L_SMPS] of F301
+    @(70.7000 mm, 39.1000 mm): PTH pad 1 [/12 POWER SUPPLY R0.4/AC_L_SMPS] of PS301
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.5600 mm, 101.2000 mm): PTH pad 3 [/FFOC] of K6
+    @(149.5500 mm, 129.2500 mm): PTH pad 6 [/FFOC] of J21
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.6000 mm, 101.2000 mm): PTH pad 4 [/FFOB] of K6
+    @(149.5500 mm, 131.7500 mm): PTH pad 5 [/FFOB] of J21
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(130.5200 mm, 101.2000 mm): PTH pad 5 [/FFOA] of K6
+    @(149.5500 mm, 134.2500 mm): PTH pad 4 [/FFOA] of J21
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(103.2500 mm, 109.7500 mm): Track [/B_RLY7] on B.Cu, length 2.2500 mm
+    @(96.1625 mm, 91.4500 mm): Pad 2 [/B_RLY7] of Q7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.0000 mm, 105.8200 mm): Pad 1 [/CMD_PROT_IN] of U23 on F.Cu
+    @(77.0000 mm, 108.5875 mm): Pad 2 [/CMD_PROT_IN] of R30 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.3000 mm, 104.2500 mm): Pad 1 [/POS_FILT] of C44 on B.Cu
+    @(69.8750 mm, 108.5000 mm): Track [/POS_FILT] on B.Cu, length 0.8750 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.5000 mm, 104.1800 mm): Pad 9 [/POS_FILT] of U23 on F.Cu
+    @(75.3000 mm, 104.2500 mm): Pad 1 [/POS_FILT] of C44 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.8625 mm, 135.1375 mm): Pad 1 [/BD_DAC] of U17 on F.Cu
+    @(108.2500 mm, 135.8125 mm): Pad 1 [/BD_DAC] of R44 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.5600 mm, 122.2000 mm): PTH pad 3 [/FFC] of K8
+    @(149.5500 mm, 114.2500 mm): PTH pad 12 [/FFC] of J21
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.6000 mm, 122.2000 mm): PTH pad 4 [/FFB] of K8
+    @(149.5500 mm, 116.7500 mm): PTH pad 11 [/FFB] of J21
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(130.5200 mm, 122.2000 mm): PTH pad 5 [/FFA] of K8
+    @(149.5500 mm, 119.2500 mm): PTH pad 10 [/FFA] of J21
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(130.5200 mm, 90.7000 mm): PTH pad 5 [/POA] of K5
+    @(149.5500 mm, 141.7500 mm): PTH pad 1 [/POA] of J21
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.6000 mm, 90.7000 mm): PTH pad 4 [/POB] of K5
+    @(149.5500 mm, 139.2500 mm): PTH pad 2 [/POB] of J21
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.5600 mm, 90.7000 mm): PTH pad 3 [/POC] of K5
+    @(149.5500 mm, 136.7500 mm): PTH pad 3 [/POC] of J21
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(89.4725 mm, 84.3500 mm): Pad 1 [/FB_D1] of D112 on F.Cu
+    @(100.9725 mm, 76.8500 mm): Pad 2 [/FB_D1] of D111 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.4725 mm, 76.8500 mm): Pad 1 [/FB_D2] of D111 on F.Cu
+    @(108.4725 mm, 97.8500 mm): Pad 2 [/FB_D2] of D110 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.7500 mm, 101.0000 mm): Track [/B_RLY6] on B.Cu, length 1.2500 mm
+    @(100.1625 mm, 142.9500 mm): Pad 2 [/B_RLY6] of Q6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.9875 mm, 127.2500 mm): Pad 1 [/B_RLY8] of R234 on B.Cu
+    @(95.6625 mm, 142.9500 mm): Pad 2 [/B_RLY8] of Q8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(92.3125 mm, 141.7500 mm): Pad 2 [/PWR_LED_A] of R12 on B.Cu
+    @(99.3575 mm, 109.7500 mm): Pad 2 [/PWR_LED_A] of D209 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(73.1250 mm, 90.1250 mm): Track [/CMD_BUF] on B.Cu, length 0.8839 mm
+    @(76.3000 mm, 87.5500 mm): Pad 4 [/CMD_BUF] of U25 on B.Cu
+
+** Found 27 Footprint errors **
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: 'https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C776.pdf', 회로도: '')
+    Local override; warning
+    @(66.0000 mm, 103.7500 mm): Footprint C42
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: 'https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C776.pdf', 회로도: '')
+    Local override; warning
+    @(85.0000 mm, 139.5000 mm): Footprint C43
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: 'https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C776.pdf', 회로도: '')
+    Local override; warning
+    @(84.0000 mm, 81.0000 mm): Footprint C47
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: 'https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C776.pdf', 회로도: '')
+    Local override; warning
+    @(98.2500 mm, 89.7500 mm): Footprint C51
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: 'https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C776.pdf', 회로도: '')
+    Local override; warning
+    @(118.5000 mm, 132.7500 mm): Footprint C69
+[footprint_symbol_mismatch]: 값(LF1)이 심볼 값(TBD RESERVATION ONLY)과 일치하지 않습니다
+    Local override; warning
+    @(72.0000 mm, 82.0000 mm): Footprint LF1
+[footprint_symbol_mismatch]: R05_ENVELOPE:TBD_LF1이(가) 심볼이 지정한 풋프린트()와 일치하지 않습니다
+    Local override; warning
+    @(72.0000 mm, 82.0000 mm): Footprint LF1
+[footprint_symbol_mismatch]: 풋프린트 속성이 심볼과 일치하지 않음: 'BOM에서 제외' 설정이 다릅니다
+    Local override; warning
+    @(72.0000 mm, 82.0000 mm): Footprint LF1
+[net_conflict]: 회로도의 핀 3 (/GND)에 해당하는 패드를 찾을 수 없습니다
+    Local override; warning
+    @(72.0000 mm, 82.0000 mm): Footprint LF1
+[net_conflict]: 회로도의 핀 4 (/INPUT_FILTER)에 해당하는 패드를 찾을 수 없습니다
+    Local override; warning
+    @(72.0000 mm, 82.0000 mm): Footprint LF1
+[net_conflict]: 회로도의 핀 2 (/INPUT_RET_FILTER)에 해당하는 패드를 찾을 수 없습니다
+    Local override; warning
+    @(72.0000 mm, 82.0000 mm): Footprint LF1
+[net_conflict]: 회로도의 핀 1 (/IN_4_20MA)에 해당하는 패드를 찾을 수 없습니다
+    Local override; warning
+    @(72.0000 mm, 82.0000 mm): Footprint LF1
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: 'https://toshiba.semicon-storage.com/info/TLP293-4_catalog_20260303_ALQ00029.pdf?did=69592&prodName=TLP293-4', 회로도: '')
+    Local override; warning
+    @(96.0000 mm, 124.0000 mm): Footprint PC1
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: 'https://toshiba.semicon-storage.com/info/TLP293-4_catalog_20260303_ALQ00029.pdf?did=69592&prodName=TLP293-4', 회로도: '')
+    Local override; warning
+    @(78.0000 mm, 122.0000 mm): Footprint PC2
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: 'https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/PC357N%20Series.pdf', 회로도: '')
+    Local override; warning
+    @(115.5000 mm, 141.0000 mm): Footprint U18
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: 'https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/PC357N%20Series.pdf', 회로도: '')
+    Local override; warning
+    @(87.0000 mm, 123.0000 mm): Footprint U20
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: 'https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/PC357N%20Series.pdf', 회로도: '')
+    Local override; warning
+    @(105.5000 mm, 130.0000 mm): Footprint U21
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: 'https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C776.pdf', 회로도: '')
+    Local override; warning
+    @(127.5000 mm, 64.0000 mm): Footprint C301
+[footprint_symbol_field_mismatch]: 필드 'Description'이(가) 다릅니다 (PCB: 'REVIEW ONLY; standard land; verify exact part, polarity, ESR, thermal, vibration.', 회로도: '')
+    Local override; warning
+    @(131.0000 mm, 54.5000 mm): Footprint C312
+[footprint_symbol_field_mismatch]: 필드 'Description'이(가) 다릅니다 (PCB: 'REVIEW ONLY; standard land; verify exact part, polarity, ESR, thermal, vibration.', 회로도: '')
+    Local override; warning
+    @(147.5000 mm, 65.5000 mm): Footprint C313
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: '', 회로도: 'https://www.mouser.com/datasheet/2/240/Littelfuse_Fuse_215_Datasheet.pdf-348972.pdf')
+    Local override; warning
+    @(82.3000 mm, 66.9000 mm): Footprint F301
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: '', 회로도: 'https://www.meanwell.com/Upload/PDF/IRM-15/IRM-15-SPEC.PDF')
+    Local override; warning
+    @(70.7000 mm, 39.1000 mm): Footprint PS301
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: '', 회로도: 'https://www.littelfuse.com/assetdocs/tmov-itmov?assetguid=bd475732-1071-4352-b8aa-f78b0007eb05')
+    Local override; warning
+    @(59.2500 mm, 68.9000 mm): Footprint RV301
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: '', 회로도: 'https://recom-power.com/pdf/Innoline/R-78C-1.0.pdf')
+    Local override; warning
+    @(127.5100 mm, 41.2500 mm): Footprint U301
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: '', 회로도: 'https://recom-power.com/pdf/Innoline/R-78C-1.0.pdf')
+    Local override; warning
+    @(142.5100 mm, 44.2500 mm): Footprint U302
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: '', 회로도: 'https://recom-power.com/pdf/Innoline/R-78C-1.0.pdf')
+    Local override; warning
+    @(142.5100 mm, 58.2500 mm): Footprint U303
+[footprint_symbol_field_mismatch]: 필드 'Datasheet'이(가) 다릅니다 (PCB: '', 회로도: 'https://www.ti.com/lit/ds/symlink/tps22918.pdf')
+    Local override; warning
+    @(143.0000 mm, 71.5000 mm): Footprint U304
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,101 @@
+﻿Ref,Pin,OldFunction,CADFunction,OldNet,NewNet,Match,OldNote
+U9,1,PG5,PG5_1,NC,unconnected-(U9-PG5-Pad1),OK,R0.4 reserved NC (former RX_TX_E0)
+U9,2,PE0,PE0_2,NC,unconnected-(U9-PE0-Pad2),OK,R0.4 reserved NC (former RXD0)
+U9,3,PE1,PE1_3,NC,unconnected-(U9-PE1-Pad3),OK,R0.4 reserved NC (former TXD0)
+U9,4,PE2,PE2_4,K_OPEN,/K_OPEN,OK,existing / reserved
+U9,5,PE3,PE3_5,K_CLOSE,/K_CLOSE,OK,existing / reserved
+U9,6,PE4,PE4_6,K_STOP,/K_STOP,OK,existing / reserved
+U9,7,PE5,PE5_7,K_RST_FUNC,/K_RST_FUNC,OK,existing / reserved
+U9,8,PE6,PE6_8,K_REMOTE,/K_REMOTE,OK,existing / reserved
+U9,9,PE7,PE7_9,K_LOCAL,/K_LOCAL,OK,existing / reserved
+U9,10,VCC,VCC_10,+5V,/+5V,OK,existing / reserved
+U9,11,GND,GND_11,GND,/GND,OK,existing / reserved
+U9,12,PH0,PH0_12,NC,unconnected-(U9-PH0-Pad12),OK,R0.4 reserved NC (former RXD2_TEMP)
+U9,13,PH1,PH1_13,NC,unconnected-(U9-PH1-Pad13),OK,R0.4 reserved NC (former TXD2)
+U9,14,PH2,PH2_14,NC,unconnected-(U9-PH2-Pad14),OK,R0.4 reserved NC (former RTC_SCLK)
+U9,15,PH3,PH3_15,LOOP_EN_GPIO,/LOOP_EN_GPIO,OK,R0515 candidate; DNP R276; actual firmware ownership and reset behaviour HOLD
+U9,16,PH4,PH4_16,NC,unconnected-(U9-PH4-Pad16),OK,R0.4 reserved NC (former RTC_IO)
+U9,17,PH5,PH5_17,NC,unconnected-(U9-PH5-Pad17),OK,R0.4 reserved NC (former RTC_RST)
+U9,18,PH6,PH6_18,BDFR,/BDFR,OK,existing / reserved
+U9,19,PB0,PB0_19,BDSVON,/BDSVON,OK,existing / reserved
+U9,20,PB1,PB1_20,ISP_SCK,/ISP_SCK,OK,existing / reserved
+U9,21,PB2,PB2_21,ISP_MOSI,/ISP_MOSI,OK,existing / reserved
+U9,22,PB3,PB3_22,ISP_MISO,/ISP_MISO,OK,existing / reserved
+U9,23,PB4,PB4_23,BDBRK,/BDBRK,OK,existing / reserved
+U9,24,PB5,PB5_24,BDRST,/BDRST,OK,existing / reserved
+U9,25,PB6,PB6_25,BD_FAULT,/BD_FAULT,OK,existing / reserved
+U9,26,PB7,PB7_26,MODE,/MODE,OK,existing / reserved
+U9,27,PH7,PH7_27,STOP,/STOP,OK,existing / reserved
+U9,28,PG3,PG3_28,OPEN,/OPEN,OK,existing / reserved
+U9,29,PG4,PG4_29,CLOSE,/CLOSE,OK,existing / reserved
+U9,30,RESET,RESET_30,RESET_N,/RESET_N,OK,existing / reserved
+U9,31,VCC,VCC_31,+5V,/+5V,OK,existing / reserved
+U9,32,GND,GND_32,GND,/GND,OK,existing / reserved
+U9,33,XTAL2,XTAL2_33,NC / reserved,unconnected-(U9-XTAL2-Pad33),OK,existing / reserved
+U9,34,XTAL1,XTAL1_34,CLK_16M,/CLK_16M,OK,existing / reserved
+U9,35,PL0,PL0_35,LCD_CS2,/LCD_CS2,OK,existing / reserved
+U9,36,PL1,PL1_36,LCD_CS1,/LCD_CS1,OK,existing / reserved
+U9,37,PL2,PL2_37,LCD_RST,/LCD_RST,OK,existing / reserved
+U9,38,PL3,PL3_38,LCD_RW,/LCD_RW,OK,existing / reserved
+U9,39,PL4,PL4_39,LCD_DI,/LCD_DI,OK,existing / reserved
+U9,40,PL5,PL5_40,LCD_E,/LCD_E,OK,existing / reserved
+U9,41,PL6,PL6_41,NC / reserved,unconnected-(U9-PL6-Pad41),OK,existing / reserved
+U9,42,PL7,PL7_42,NC / reserved,unconnected-(U9-PL7-Pad42),OK,existing / reserved
+U9,43,PD0,PD0_43,NC / reserved,unconnected-(U9-PD0-Pad43),OK,existing / reserved
+U9,44,PD1,PD1_44,NC / reserved,unconnected-(U9-PD1-Pad44),OK,existing / reserved
+U9,45,PD2,PD2_45,NC,unconnected-(U9-PD2-Pad45),OK,R0.4 reserved NC (former RXD1)
+U9,46,PD3,PD3_46,NC,unconnected-(U9-PD3-Pad46),OK,R0.4 reserved NC (former TXD1)
+U9,47,PD4,PD4_47,NC / reserved,unconnected-(U9-PD4-Pad47),OK,existing / reserved
+U9,48,PD5,PD5_48,NC / reserved,unconnected-(U9-PD5-Pad48),OK,existing / reserved
+U9,49,PD6,PD6_49,NC / reserved,unconnected-(U9-PD6-Pad49),OK,existing / reserved
+U9,50,PD7,PD7_50,NC / reserved,unconnected-(U9-PD7-Pad50),OK,existing / reserved
+U9,51,PG0,PG0_51,NC / reserved,unconnected-(U9-PG0-Pad51),OK,existing / reserved
+U9,52,PG1,PG1_52,NC / reserved,unconnected-(U9-PG1-Pad52),OK,existing / reserved
+U9,53,PC0,PC0_53,LD_FO,/LD_FO,OK,new GPIO
+U9,54,PC1,PC1_54,LD_FC,/LD_FC,OK,new GPIO
+U9,55,PC2,PC2_55,LD_MON,/LD_MON,OK,new GPIO
+U9,56,PC3,PC3_56,LED_R_HW,/LED_R_HW,OK,new GPIO
+U9,57,PC4,PC4_57,LED_G_HW,/LED_G_HW,OK,new GPIO
+U9,58,PC5,PC5_58,LED_Y,/LED_Y,OK,new GPIO
+U9,59,PC6,PC6_59,NC / reserved,unconnected-(U9-PC6-Pad59),OK,existing / reserved
+U9,60,PC7,PC7_60,NC / reserved,unconnected-(U9-PC7-Pad60),OK,existing / reserved
+U9,61,VCC,VCC_61,+5V,/+5V,OK,existing / reserved
+U9,62,GND,GND_62,GND,/GND,OK,existing / reserved
+U9,63,PJ0,PJ0_63,NC / reserved,unconnected-(U9-PJ0-Pad63),OK,existing / reserved
+U9,64,PJ1,PJ1_64,NC / reserved,unconnected-(U9-PJ1-Pad64),OK,existing / reserved
+U9,65,PJ2,PJ2_65,NC / reserved,unconnected-(U9-PJ2-Pad65),OK,existing / reserved
+U9,66,PJ3,PJ3_66,NC / reserved,unconnected-(U9-PJ3-Pad66),OK,existing / reserved
+U9,67,PJ4,PJ4_67,NC / reserved,unconnected-(U9-PJ4-Pad67),OK,existing / reserved
+U9,68,PJ5,PJ5_68,NC / reserved,unconnected-(U9-PJ5-Pad68),OK,existing / reserved
+U9,69,PJ6,PJ6_69,NC / reserved,unconnected-(U9-PJ6-Pad69),OK,existing / reserved
+U9,70,PG2,PG2_70,NC / reserved,unconnected-(U9-PG2-Pad70),OK,existing / reserved
+U9,71,PA7,PA7_71,DATA7,/DATA7,OK,existing / reserved
+U9,72,PA6,PA6_72,DATA6,/DATA6,OK,existing / reserved
+U9,73,PA5,PA5_73,DATA5,/DATA5,OK,existing / reserved
+U9,74,PA4,PA4_74,DATA4,/DATA4,OK,existing / reserved
+U9,75,PA3,PA3_75,DATA3,/DATA3,OK,existing / reserved
+U9,76,PA2,PA2_76,DATA2,/DATA2,OK,existing / reserved
+U9,77,PA1,PA1_77,DATA1,/DATA1,OK,existing / reserved
+U9,78,PA0,PA0_78,DATA0,/DATA0,OK,existing / reserved
+U9,79,PJ7,PJ7_79,NC / reserved,unconnected-(U9-PJ7-Pad79),OK,existing / reserved
+U9,80,VCC,VCC_80,+5V,/+5V,OK,existing / reserved
+U9,81,GND,GND_81,GND,/GND,OK,existing / reserved
+U9,82,PK7,PK7_82,ADC_FAULT_GPIO,/ADC_FAULT_GPIO,OK,R058 PK7 input only; active-low FF via R269; firmware porting mandatory
+U9,83,PK6,PK6_83,BUZZER_EN,/BUZZER_EN,OK,new GPIO
+U9,84,PK5,PK5_84,OR_FF,/OR_FF,OK,new GPIO
+U9,85,PK4,PK4_85,OR_FFC,/OR_FFC,OK,new GPIO
+U9,86,PK3,PK3_86,OR_FFO,/OR_FFO,OK,new GPIO
+U9,87,PK2,PK2_87,OR_R,/OR_R,OK,new GPIO
+U9,88,PK1,PK1_88,NC / reserved,unconnected-(U9-PK1-Pad88),OK,existing / reserved
+U9,89,PK0,PK0_89,BACK,/BACK,OK,existing / reserved
+U9,90,PF7,PF7_90,BLDC_E,/BLDC_E,OK,existing / reserved
+U9,91,PF6,PF6_91,NC,unconnected-(U9-PF6-Pad91),OK,R0.4 reserved NC (former LCD_E_DAC)
+U9,92,PF5,PF5_92,OUTPUT_E,/OUTPUT_E,OK,existing / reserved
+U9,93,PF4,PF4_93,DACD,/DACD,OK,existing / reserved
+U9,94,PF3,PF3_94,INPUT_E,/INPUT_E,OK,existing / reserved
+U9,95,PF2,PF2_95,POTEN_E,/POTEN_E,OK,existing / reserved
+U9,96,PF1,PF1_96,ADCD,/ADCD,OK,existing / reserved
+U9,97,PF0,PF0_97,SCLK,/SCLK,OK,existing / reserved
+U9,98,AREF,AREF_98,AREF,/AREF,OK,existing / reserved
+U9,99,GND,GND_99,GND,/GND,OK,existing / reserved
+U9,100,AVCC,AVCC_100,AVCC,/AVCC,OK,existing / reserved

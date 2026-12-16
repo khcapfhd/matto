@@ -1,0 +1,8 @@
+(footprint "TMOV14_L2B7_P7p5_REVIEW" (version 20240108) (generator pcbnew) (layer "F.Cu") (descr "Candidate thermally protected 2-lead 275VAC 14mm MOV, 110J (2ms), 6kA single 8/20us, max clamp 710V at 50A. L2B7 in-line crimped option; nominal pitch 7.5mm, 1.4mm drill engineering assumption. Verify lead offset, body centering, sample fit, max height 22.5mm, temperature <=85C, surge duty and fuse coordination. No release.") (attr through_hole)
+(property "Reference" "REF**" (at 0 0 0) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.12))))
+(property "Value" "TMOV14_L2B7_P7p5_REVIEW" (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 0.8 0.8) (thickness 0.12))))
+(fp_rect (start -8.5 -4.75) (end 8.5 4.75) (stroke (width 0.1) (type default)) (fill no) (layer "F.Fab"))
+(fp_rect (start -8.75 -5.25) (end 8.75 5.25) (stroke (width 0.05) (type default)) (fill no) (layer "F.CrtYd"))
+(pad "1" thru_hole circle (at -3.75 0) (size 2.8 2.8) (drill 1.4) (layers "*.Cu" "*.Mask"))
+(pad "2" thru_hole circle (at 3.75 0) (size 2.8 2.8) (drill 1.4) (layers "*.Cu" "*.Mask"))
+)

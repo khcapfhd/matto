@@ -1,0 +1,8 @@
+(footprint "Fuse_215_Axial_P25p4_REVIEW" (version 20240108) (generator pcbnew) (layer "F.Cu") (descr "Candidate 2A time-lag ceramic 250VAC; 1500A @250VAC interrupt rating (approval dependent), nominal melting I2t 11.68 A2s. 25.4mm formed lead pitch and 1.2mm drill are engineering assumptions; verify sample, inrush I2t, upstream fault current, MOV coordination, ambient derating and lead bend process. No release.") (attr through_hole)
+(property "Reference" "REF**" (at 0 0 0) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.12))))
+(property "Value" "Fuse_215_Axial_P25p4_REVIEW" (at 0 0 0) (layer "F.Fab") (hide yes) (effects (font (size 0.8 0.8) (thickness 0.12))))
+(fp_rect (start -11.25 -3) (end 11.25 3) (stroke (width 0.1) (type default)) (fill no) (layer "F.Fab"))
+(fp_rect (start -14.15 -3.25) (end 14.15 3.25) (stroke (width 0.05) (type default)) (fill no) (layer "F.CrtYd"))
+(pad "1" thru_hole circle (at -12.7 0) (size 2.4 2.4) (drill 1.2) (layers "*.Cu" "*.Mask"))
+(pad "2" thru_hole circle (at 12.7 0) (size 2.4 2.4) (drill 1.2) (layers "*.Cu" "*.Mask"))
+)

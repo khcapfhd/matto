@@ -1,0 +1,101 @@
+﻿Pin,MCU,Net,Status
+1,PG5,NC,R0.4 reserved NC (former RX_TX_E0)
+2,PE0,NC,R0.4 reserved NC (former RXD0)
+3,PE1,NC,R0.4 reserved NC (former TXD0)
+4,PE2,K_OPEN,existing / reserved
+5,PE3,K_CLOSE,existing / reserved
+6,PE4,K_STOP,existing / reserved
+7,PE5,K_RST_FUNC,existing / reserved
+8,PE6,K_REMOTE,existing / reserved
+9,PE7,K_LOCAL,existing / reserved
+10,VCC,+5V,existing / reserved
+11,GND,GND,existing / reserved
+12,PH0,NC,R0.4 reserved NC (former RXD2_TEMP)
+13,PH1,NC,R0.4 reserved NC (former TXD2)
+14,PH2,NC,R0.4 reserved NC (former RTC_SCLK)
+15,PH3,LOOP_EN_GPIO,R0515 candidate; DNP R276; actual firmware ownership and reset behaviour HOLD
+16,PH4,NC,R0.4 reserved NC (former RTC_IO)
+17,PH5,NC,R0.4 reserved NC (former RTC_RST)
+18,PH6,BDFR,existing / reserved
+19,PB0,BDSVON,existing / reserved
+20,PB1,ISP_SCK,existing / reserved
+21,PB2,ISP_MOSI,existing / reserved
+22,PB3,ISP_MISO,existing / reserved
+23,PB4,BDBRK,existing / reserved
+24,PB5,BDRST,existing / reserved
+25,PB6,BD_FAULT,existing / reserved
+26,PB7,MODE,existing / reserved
+27,PH7,STOP,existing / reserved
+28,PG3,OPEN,existing / reserved
+29,PG4,CLOSE,existing / reserved
+30,RESET,RESET_N,existing / reserved
+31,VCC,+5V,existing / reserved
+32,GND,GND,existing / reserved
+33,XTAL2,NC / reserved,existing / reserved
+34,XTAL1,CLK_16M,existing / reserved
+35,PL0,LCD_CS2,existing / reserved
+36,PL1,LCD_CS1,existing / reserved
+37,PL2,LCD_RST,existing / reserved
+38,PL3,LCD_RW,existing / reserved
+39,PL4,LCD_DI,existing / reserved
+40,PL5,LCD_E,existing / reserved
+41,PL6,NC / reserved,existing / reserved
+42,PL7,NC / reserved,existing / reserved
+43,PD0,NC / reserved,existing / reserved
+44,PD1,NC / reserved,existing / reserved
+45,PD2,NC,R0.4 reserved NC (former RXD1)
+46,PD3,NC,R0.4 reserved NC (former TXD1)
+47,PD4,NC / reserved,existing / reserved
+48,PD5,NC / reserved,existing / reserved
+49,PD6,NC / reserved,existing / reserved
+50,PD7,NC / reserved,existing / reserved
+51,PG0,NC / reserved,existing / reserved
+52,PG1,NC / reserved,existing / reserved
+53,PC0,LD_FO,new GPIO
+54,PC1,LD_FC,new GPIO
+55,PC2,LD_MON,new GPIO
+56,PC3,LED_R_HW,new GPIO
+57,PC4,LED_G_HW,new GPIO
+58,PC5,LED_Y,new GPIO
+59,PC6,NC / reserved,existing / reserved
+60,PC7,NC / reserved,existing / reserved
+61,VCC,+5V,existing / reserved
+62,GND,GND,existing / reserved
+63,PJ0,NC / reserved,existing / reserved
+64,PJ1,NC / reserved,existing / reserved
+65,PJ2,NC / reserved,existing / reserved
+66,PJ3,NC / reserved,existing / reserved
+67,PJ4,NC / reserved,existing / reserved
+68,PJ5,NC / reserved,existing / reserved
+69,PJ6,NC / reserved,existing / reserved
+70,PG2,NC / reserved,existing / reserved
+71,PA7,DATA7,existing / reserved
+72,PA6,DATA6,existing / reserved
+73,PA5,DATA5,existing / reserved
+74,PA4,DATA4,existing / reserved
+75,PA3,DATA3,existing / reserved
+76,PA2,DATA2,existing / reserved
+77,PA1,DATA1,existing / reserved
+78,PA0,DATA0,existing / reserved
+79,PJ7,NC / reserved,existing / reserved
+80,VCC,+5V,existing / reserved
+81,GND,GND,existing / reserved
+82,PK7,ADC_FAULT_GPIO,R058 PK7 input only; active-low FF via R269; firmware porting mandatory
+83,PK6,BUZZER_EN,new GPIO
+84,PK5,OR_FF,new GPIO
+85,PK4,OR_FFC,new GPIO
+86,PK3,OR_FFO,new GPIO
+87,PK2,OR_R,new GPIO
+88,PK1,NC / reserved,existing / reserved
+89,PK0,BACK,existing / reserved
+90,PF7,BLDC_E,existing / reserved
+91,PF6,NC,R0.4 reserved NC (former LCD_E_DAC)
+92,PF5,OUTPUT_E,existing / reserved
+93,PF4,DACD,existing / reserved
+94,PF3,INPUT_E,existing / reserved
+95,PF2,POTEN_E,existing / reserved
+96,PF1,ADCD,existing / reserved
+97,PF0,SCLK,existing / reserved
+98,AREF,AREF,existing / reserved
+99,GND,GND,existing / reserved
+100,AVCC,AVCC,existing / reserved

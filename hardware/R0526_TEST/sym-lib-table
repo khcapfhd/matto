@@ -1,0 +1,4 @@
+(sym_lib_table
+ (version 7)
+ (lib (name "HWC_R01")(type "KiCad")(uri "${KIPRJMOD}/HWC_R01.kicad_sym")(options "")(descr "R0.3 draft symbols"))
+)
